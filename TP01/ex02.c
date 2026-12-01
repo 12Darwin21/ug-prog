@@ -9,7 +9,7 @@ int main(void)
     i = 0;
     while (i < number)
     {
-        write(1, "Fait\n", 7);
+        write(1, "Fait\n", 6);
         i = i + 1;
     }
     return (0);
