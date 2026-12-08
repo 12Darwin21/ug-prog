@@ -2,5 +2,5 @@
 
 void ft_print(void)
 {
-    write(1, "Tomber dans les pommes\n", 27);
+    write(1, "Tomber dans les pommes\n", 24);
 }
